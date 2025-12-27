@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "797559409568",
+    "project_id": "complaint-system-fb314",
+    "storage_bucket": "complaint-system-fb314.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:797559409568:android:0e04a3f0319650009832c5",
+        "android_client_info": {
+          "package_name": "com.example.flutter_application_1"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBC9D_L4lGdQZgm9VhZDVJR1vrcN5AsDo8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
